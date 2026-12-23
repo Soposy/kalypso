@@ -1,49 +1,98 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-lang="de" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Datenschutz / Privacy</title>
-<style>body{font:17px/1.6 system-ui;max-width:42rem;margin:auto;padding:1.5rem;color:#0d1e42;background:#fff}h1,h2{line-height:1.25}a{color:#b34700}@media(prefers-color-scheme:dark){body{color:#e6ebf5;background:#0d1e42}a{color:#ffa45c}}</style>
+<title>Datenschutz / Privacy – Kalypso</title>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<p><a href="#de">Deutsch</a> · <a href="#en">English</a></p>
-<section id="de" lang="de">
-<h1>Datenschutzerklärung für Kalypso</h1>
-<p>Stand: 23. Dezember 2026. Anbieter: Soposy, <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a></p>
-<h2>Kurz gesagt</h2>
-<p>Kalypso hat keinen eigenen Server. Deine Mails und Zugangsdaten liegen auf deinem Gerät und gehen nur an deinen Mail-Anbieter. Die App enthält keine Werbung und keine Analyse-Dienste.</p>
-<h2>Auf deinem Gerät</h2>
-<p>Geladene Mails, Konten, Einstellungen und Prüfergebnisse werden in einer lokalen Datenbank gespeichert. Passwörter und Anmelde-Tokens liegen im geschützten Speicher des Betriebssystems. Die Prüfung auf Phishing-Merkmale läuft auf dem Gerät.</p>
-<h2>Dein Mail-Anbieter</h2>
-<p>Zum Abrufen, Senden, Verschieben und Löschen von Mails verbindet sich die App verschlüsselt mit den Servern des Anbieters, den du einrichtest. Bei einer Anmeldung über Google oder Microsoft öffnet sich deren Anmeldeseite. Es gilt die Datenschutzerklärung des Anbieters.</p>
-<h2>Online-Prüfung von Domains</h2>
-<p>Wenn du eine Domain prüfst oder die automatische Prüfung eingeschaltet ist, fragt die App den Domain-Namen des Absenders bei Cloudflare und über rdap.org beim zuständigen Register ab. Übertragen werden der Domain-Name und, technisch bedingt, deine IP-Adresse, aber keine Mailadressen und keine Mail-Inhalte. Die automatische Prüfung lässt sich in den Einstellungen abschalten.</p>
-<h2>Bilder, Links und Abbestellen</h2>
-<p>Externe Bilder lädt die App erst, wenn du zustimmst. Dann, beim Öffnen eines Links und beim Abbestellen eines Newsletters erfährt der jeweilige Server deine IP-Adresse. Je nach Newsletter wird zum Abbestellen eine Mail von deiner Adresse gesendet.</p>
-<h2>Löschen</h2>
-<p>Entfernst du ein Konto, löscht die App dessen Mails und Zugangsdaten vom Gerät. Bei deinem Anbieter bleiben die Mails erhalten.</p>
-<h2>Deine Rechte</h2>
-<p>Wir erhalten über die App keine Daten von dir. Wenn du uns schreibst, verwenden wir deine Angaben nur für die Antwort. Du kannst Auskunft, Berichtigung oder Löschung verlangen und dich bei einer Datenschutzbehörde beschweren.</p>
+<header><div class="bar"><span class="logo">Kalypso</span><button id="lang">English</button><button id="theme" aria-label="Theme">☀️</button></div></header>
+<section class="hero">
+<div lang="de"><span class="pill">Rechtliches</span><h1>Datenschutz<b>erklärung</b></h1><p>Stand: 23. Dezember 2026</p></div>
+<div lang="en"><span class="pill">Legal</span><h1>Privacy <b>Policy</b></h1><p>Last updated: 23 December 2026</p></div>
 </section>
-<hr>
-<section id="en" lang="en">
-<h1>Privacy policy for Kalypso</h1>
-<p>Last updated: 23 December 2026. Provider: Soposy, <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a></p>
-<h2>In short</h2>
-<p>Kalypso has no server of its own. Your mail and credentials stay on your device and are only sent to your mail provider. The app contains no ads and no analytics.</p>
-<h2>On your device</h2>
-<p>Downloaded mail, accounts, settings and check results are stored in a local database. Passwords and sign-in tokens are kept in the operating system's protected storage. Checks for signs of phishing run on the device.</p>
-<h2>Your mail provider</h2>
-<p>To fetch, send, move and delete mail, the app connects over an encrypted connection to the servers of the provider you set up. Signing in with Google or Microsoft opens their sign-in page. The provider's privacy policy applies.</p>
-<h2>Online domain checks</h2>
-<p>When you check a domain, or when automatic checks are on, the app looks up the sender's domain name at Cloudflare and, through rdap.org, at the responsible registry. The domain name and, for technical reasons, your IP address are transmitted, but no mail addresses and no mail content. Automatic checks can be turned off in the settings.</p>
-<h2>Images, links and unsubscribing</h2>
-<p>The app loads external images only after you agree. When it does, when you open a link and when you unsubscribe from a newsletter, the server in question learns your IP address. Some newsletters are cancelled by a mail sent from your address.</p>
-<h2>Deletion</h2>
-<p>When you remove an account, the app deletes its mail and credentials from the device. Your mail stays with your provider.</p>
-<h2>Your rights</h2>
-<p>We receive no data from you through the app. If you write to us, we use your details only to reply. You can request access, correction or deletion and complain to a data protection authority.</p>
-</section>
+<main>
+<div lang="de">
+<div class="card"><h2>Einleitung</h2>
+<p><strong>Kalypso</strong> ist ein Mail-Programm von Soposy. Diese Erklärung beschreibt, wie die App mit deinen Daten umgeht.</p>
+<p class="box"><strong>Datenschutz von Anfang an:</strong> Kalypso hat keinen eigenen Server, keine Nutzerkonten und kein Tracking. Deine Mails gehen nur zwischen deinem Gerät und deinem Mail-Anbieter hin und her.</p>
+</div>
+<div class="card"><h2>Daten auf deinem Gerät</h2>
+<p>Diese Daten speichert die App <strong>nur auf deinem Gerät</strong>:</p>
+<ul><li>Geladene Mails und Ordner</li><li>Deine Mail-Konten und Einstellungen</li><li>Vertraute Absender und abbestellte Newsletter</li><li>Ergebnisse der Absender- und Domain-Prüfung</li><li>Passwörter und Anmelde-Tokens im geschützten Speicher des Betriebssystems</li></ul>
+<p class="box"><strong>Wir haben keinen Zugriff auf diese Daten.</strong></p>
+</div>
+<div class="card"><h2>Dein Mail-Anbieter</h2>
+<p>Zum Abrufen, Senden, Verschieben und Löschen verbindet sich die App verschlüsselt mit dem Anbieter, den du einrichtest. Dort gilt dessen Datenschutzerklärung:</p>
+<ul><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://privacy.microsoft.com">Microsoft</a></li><li><a href="https://www.apple.com/legal/privacy/">Apple</a></li><li>Andere Anbieter: siehe deren Webseite</li></ul>
+</div>
+<div class="card"><h2>Weitere Verbindungen</h2>
+<div class="table"><table><tr><th>Wann</th><th>Was übertragen wird</th><th>Optional?</th></tr>
+<tr><td>Online-Prüfung einer Domain</td><td>Domain-Name des Absenders an <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> und über <a href="https://about.rdap.org">rdap.org</a> an das Register</td><td>Ja, abschaltbar</td></tr>
+<tr><td>Externe Bilder</td><td>Abruf beim Server des Absenders</td><td>Ja, erst nach Zustimmung</td></tr>
+<tr><td>Links öffnen</td><td>Aufruf der Webseite</td><td>Ja</td></tr>
+<tr><td>Newsletter abbestellen</td><td>Anfrage an den Absender oder eine Mail von deiner Adresse</td><td>Ja</td></tr></table></div>
+<p class="note">Der jeweilige Server sieht dabei technisch bedingt deine IP-Adresse. Mailadressen und Mail-Inhalte werden für die Domain-Prüfung nicht übertragen.</p>
+</div>
+<div class="card"><h2>Prüfung auf dem Gerät</h2>
+<p>Die Suche nach Phishing-Merkmalen in Text, Links und Anhängen läuft <strong>vollständig auf deinem Gerät</strong>. Es wird kein externer KI-Dienst verwendet.</p>
+</div>
+<div class="card"><h2>Was wir nicht erheben</h2>
+<ul><li>Name, Mailadresse oder Anschrift</li><li>Geräte- oder Werbe-IDs</li><li>Nutzungsstatistiken und Absturzberichte</li><li>Standortdaten</li><li>Daten über Analyse- oder Werbe-Dienste</li></ul>
+</div>
+<div class="card"><h2>Daten löschen</h2>
+<ul><li>Konto in den Einstellungen entfernen: löscht dessen Mails und Zugangsdaten vom Gerät</li><li>App deinstallieren: löscht die lokale Datenbank</li></ul>
+<p>Bei deinem Anbieter bleiben die Mails erhalten.</p>
+</div>
+<div class="card"><h2>Kinder</h2>
+<p>Kalypso richtet sich nicht an Kinder. Wir erheben wissentlich keine Daten von Kindern.</p>
+</div>
+<div class="card"><h2>Kontakt und deine Rechte</h2>
+<p>Fragen beantworten wir unter <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a>. Deine Angaben verwenden wir nur für die Antwort. Du kannst Auskunft, Berichtigung oder Löschung verlangen und dich bei einer Datenschutzbehörde beschweren.</p>
+</div>
+</div>
+<div lang="en">
+<div class="card"><h2>Introduction</h2>
+<p><strong>Kalypso</strong> is a mail app by Soposy. This policy explains how the app handles your data.</p>
+<p class="box"><strong>Privacy-first by design:</strong> Kalypso has no server of its own, no user accounts and no tracking. Your mail only travels between your device and your mail provider.</p>
+</div>
+<div class="card"><h2>Data stored on your device</h2>
+<p>The app stores this data <strong>only on your device</strong>:</p>
+<ul><li>Downloaded mail and folders</li><li>Your mail accounts and settings</li><li>Trusted senders and cancelled newsletters</li><li>Results of sender and domain checks</li><li>Passwords and sign-in tokens, in the operating system's protected storage</li></ul>
+<p class="box"><strong>We have no access to this data.</strong></p>
+</div>
+<div class="card"><h2>Your mail provider</h2>
+<p>To fetch, send, move and delete mail, the app connects over an encrypted connection to the provider you set up. Their privacy policy applies:</p>
+<ul><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://privacy.microsoft.com">Microsoft</a></li><li><a href="https://www.apple.com/legal/privacy/">Apple</a></li><li>Other providers: see their website</li></ul>
+</div>
+<div class="card"><h2>Other connections</h2>
+<div class="table"><table><tr><th>When</th><th>What is sent</th><th>Optional?</th></tr>
+<tr><td>Online domain check</td><td>The sender's domain name to <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> and, through <a href="https://about.rdap.org">rdap.org</a>, to the registry</td><td>Yes, can be turned off</td></tr>
+<tr><td>External images</td><td>A request to the sender's server</td><td>Yes, only after you agree</td></tr>
+<tr><td>Opening links</td><td>A visit to the website</td><td>Yes</td></tr>
+<tr><td>Unsubscribing</td><td>A request to the sender or a mail from your address</td><td>Yes</td></tr></table></div>
+<p class="note">For technical reasons the server in question sees your IP address. No mail addresses or mail content are sent for domain checks.</p>
+</div>
+<div class="card"><h2>On-device checks</h2>
+<p>The search for signs of phishing in text, links and attachments runs <strong>entirely on your device</strong>. No external AI service is used.</p>
+</div>
+<div class="card"><h2>What we do not collect</h2>
+<ul><li>Name, mail address or postal address</li><li>Device identifiers or advertising IDs</li><li>Usage analytics or crash reports</li><li>Location data</li><li>Any data through analytics or advertising services</li></ul>
+</div>
+<div class="card"><h2>Data deletion</h2>
+<ul><li>Remove an account in the settings: deletes its mail and credentials from the device</li><li>Uninstall the app: deletes the local database</li></ul>
+<p>Your mail stays with your provider.</p>
+</div>
+<div class="card"><h2>Children</h2>
+<p>Kalypso is not aimed at children. We do not knowingly collect data from children.</p>
+</div>
+<div class="card"><h2>Contact and your rights</h2>
+<p>Write to <a href="mailto:apps.soposy@gmail.com">apps.soposy@gmail.com</a> with any questions. We use your details only to reply. You can request access, correction or deletion and complain to a data protection authority.</p>
+</div>
+</div>
+</main>
+<footer><p>© 2026 Soposy</p><p>Kalypso · Bundle ID: com.soposy.kalypso</p></footer>
+<script src="../page.js"></script>
 </body>
 </html>
