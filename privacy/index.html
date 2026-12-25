@@ -20,7 +20,7 @@
 </div>
 <div class="card"><h2>Daten auf deinem Gerät</h2>
 <p>Diese Daten speichert die App <strong>nur auf deinem Gerät</strong>:</p>
-<ul><li>Geladene Mails und Ordner</li><li>Deine Mail-Konten und Einstellungen</li><li>Vertraute Absender und abbestellte Newsletter</li><li>Ergebnisse der Absender- und Domain-Prüfung</li><li>Adressen, an die du geschrieben hast, für Vorschläge beim Schreiben</li><li>Noch nicht gesendete Mails im Postausgang</li><li>Öffentliche PGP-Schlüssel deiner Kontakte</li><li>Passwörter, Anmelde-Tokens und dein privater PGP-Schlüssel im geschützten Speicher des Betriebssystems</li></ul>
+<ul><li>Geladene Mails und Ordner</li><li>Deine Mail-Konten und Einstellungen</li><li>Vertraute Absender und abbestellte Newsletter</li><li>Ergebnisse der Absender- und Domain-Prüfung</li><li>Adressen, an die du geschrieben hast, für Vorschläge beim Schreiben</li><li>Noch nicht gesendete Mails im Postausgang</li><li>Passwörter und Anmelde-Tokens im geschützten Speicher des Betriebssystems</li></ul>
 <p class="box"><strong>Wir haben keinen Zugriff auf diese Daten.</strong></p>
 </div>
 <div class="card"><h2>Deine Kontakte</h2>
@@ -29,8 +29,8 @@
 <div class="card"><h2>Benachrichtigungen</h2>
 <p>Die App sieht im Hintergrund selbst bei deinem Mail-Anbieter nach neuen Mails und zeigt die Benachrichtigung direkt auf dem Gerät an. Es ist <strong>kein Server von uns und kein Push-Dienst</strong> beteiligt. In den Einstellungen kannst du das je Konto abschalten.</p>
 </div>
-<div class="card"><h2>App-Sperre und Verschlüsselung</h2>
-<p>Fingerabdruck und Gesicht prüft allein das Betriebssystem. Die App erfährt nur, ob die Prüfung erfolgreich war. Mit PGP verschlüsselte Mails entschlüsselt die App auf dem Gerät und speichert den lesbaren Inhalt nicht. Eine Sicherung deines Schlüssels entsteht nur, wenn du sie selbst anlegst.</p>
+<div class="card"><h2>App-Sperre</h2>
+<p>Fingerabdruck und Gesicht prüft allein das Betriebssystem. Die App erfährt nur, ob die Prüfung erfolgreich war.</p>
 </div>
 <div class="card"><h2>Dein Mail-Anbieter</h2>
 <p>Zum Abrufen, Senden, Verschieben und Löschen verbindet sich die App verschlüsselt mit dem Anbieter, den du einrichtest. Dort gilt dessen Datenschutzerklärung:</p>
@@ -44,7 +44,6 @@
 <tr><td>Absender-Icons</td><td>Aufruf der Webseite des Absenders, nur bei bestätigten Absendern ohne Warnung</td><td>Ja, abschaltbar</td></tr>
 <tr><td>Links öffnen</td><td>Aufruf der Webseite</td><td>Ja</td></tr>
 <tr><td>Weiterleitungen eines Links prüfen</td><td>Aufruf des Links und aller Seiten, zu denen er weiterleitet</td><td>Ja, nur auf Knopfdruck</td></tr>
-<tr><td>PGP-Schlüssel eines Empfängers suchen</td><td>Mailadresse des Empfängers, teils als Prüfwert, an die Domain seines Mail-Anbieters und an <a href="https://keys.openpgp.org/about/privacy">keys.openpgp.org</a></td><td>Ja, nur wenn du einen eigenen PGP-Schlüssel hast</td></tr>
 <tr><td>Newsletter abbestellen</td><td>Anfrage an den Absender oder eine Mail von deiner Adresse</td><td>Ja</td></tr></table></div>
 <p class="note">Der jeweilige Server sieht dabei technisch bedingt deine IP-Adresse. Mailadressen und Mail-Inhalte werden für die Domain-Prüfung nicht übertragen.</p>
 </div>
@@ -55,7 +54,7 @@
 <ul><li>Name, Mailadresse oder Anschrift</li><li>Geräte- oder Werbe-IDs</li><li>Nutzungsstatistiken und Absturzberichte</li><li>Standortdaten</li><li>Daten über Analyse- oder Werbe-Dienste</li></ul>
 </div>
 <div class="card"><h2>Daten löschen</h2>
-<ul><li>Konto in den Einstellungen entfernen: löscht dessen Mails, Zugangsdaten und PGP-Schlüssel vom Gerät</li><li>App deinstallieren: löscht die lokale Datenbank</li></ul>
+<ul><li>Konto in den Einstellungen entfernen: löscht dessen Mails und Zugangsdaten vom Gerät</li><li>App deinstallieren: löscht die lokale Datenbank</li></ul>
 <p>Bei deinem Anbieter bleiben die Mails erhalten.</p>
 </div>
 <div class="card"><h2>Kinder</h2>
@@ -72,7 +71,7 @@
 </div>
 <div class="card"><h2>Data stored on your device</h2>
 <p>The app stores this data <strong>only on your device</strong>:</p>
-<ul><li>Downloaded mail and folders</li><li>Your mail accounts and settings</li><li>Trusted senders and cancelled newsletters</li><li>Results of sender and domain checks</li><li>Addresses you have written to, for suggestions while you write</li><li>Mail in the outbox that has not been sent yet</li><li>Public PGP keys of your contacts</li><li>Passwords, sign-in tokens and your private PGP key, in the operating system's protected storage</li></ul>
+<ul><li>Downloaded mail and folders</li><li>Your mail accounts and settings</li><li>Trusted senders and cancelled newsletters</li><li>Results of sender and domain checks</li><li>Addresses you have written to, for suggestions while you write</li><li>Mail in the outbox that has not been sent yet</li><li>Passwords and sign-in tokens, in the operating system's protected storage</li></ul>
 <p class="box"><strong>We have no access to this data.</strong></p>
 </div>
 <div class="card"><h2>Your contacts</h2>
@@ -81,8 +80,8 @@
 <div class="card"><h2>Notifications</h2>
 <p>The app itself checks your mail provider for new mail in the background and shows the notification directly on the device. <strong>No server of ours and no push service</strong> is involved. You can turn this off for each account in the settings.</p>
 </div>
-<div class="card"><h2>App lock and encryption</h2>
-<p>Only the operating system checks your fingerprint or face. The app merely learns whether the check succeeded. Mail encrypted with PGP is decrypted on the device, and its readable content is not stored. A backup of your key only exists if you create one yourself.</p>
+<div class="card"><h2>App lock</h2>
+<p>Only the operating system checks your fingerprint or face. The app merely learns whether the check succeeded.</p>
 </div>
 <div class="card"><h2>Your mail provider</h2>
 <p>To fetch, send, move and delete mail, the app connects over an encrypted connection to the provider you set up. Their privacy policy applies:</p>
@@ -96,7 +95,6 @@
 <tr><td>Sender icons</td><td>A visit to the sender's website, only for verified senders without warnings</td><td>Yes, can be turned off</td></tr>
 <tr><td>Opening links</td><td>A visit to the website</td><td>Yes</td></tr>
 <tr><td>Checking where a link forwards to</td><td>A visit to the link and all pages it forwards to</td><td>Yes, only when you tap the button</td></tr>
-<tr><td>Searching for a recipient's PGP key</td><td>The recipient's mail address, partly as a hash, to the domain of their mail provider and to <a href="https://keys.openpgp.org/about/privacy">keys.openpgp.org</a></td><td>Yes, only if you have a PGP key of your own</td></tr>
 <tr><td>Unsubscribing</td><td>A request to the sender or a mail from your address</td><td>Yes</td></tr></table></div>
 <p class="note">For technical reasons the server in question sees your IP address. No mail addresses or mail content are sent for domain checks.</p>
 </div>
@@ -107,7 +105,7 @@
 <ul><li>Name, mail address or postal address</li><li>Device identifiers or advertising IDs</li><li>Usage analytics or crash reports</li><li>Location data</li><li>Any data through analytics or advertising services</li></ul>
 </div>
 <div class="card"><h2>Data deletion</h2>
-<ul><li>Remove an account in the settings: deletes its mail, credentials and PGP key from the device</li><li>Uninstall the app: deletes the local database</li></ul>
+<ul><li>Remove an account in the settings: deletes its mail and credentials from the device</li><li>Uninstall the app: deletes the local database</li></ul>
 <p>Your mail stays with your provider.</p>
 </div>
 <div class="card"><h2>Children</h2>
