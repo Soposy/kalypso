@@ -39,6 +39,7 @@
 <div class="card"><h2>Weitere Verbindungen</h2>
 <div class="table"><table><tr><th>Wann</th><th>Was übertragen wird</th><th>Optional?</th></tr>
 <tr><td>Online-Prüfung einer Domain</td><td>Domain-Name des Absenders an <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> und über <a href="https://about.rdap.org">rdap.org</a> an das Register. Bei .de-Domains nur auf Knopfdruck an <a href="https://www.denic.de/datenschutzerklaerung/">DENIC</a></td><td>Ja, abschaltbar</td></tr>
+<tr><td>Online-Prüfung des sendenden Servers</td><td>IP-Adresse des Servers, der eine Mail abgeliefert hat, und der dazu gefundene Name an Cloudflare. Nur wenn die Echtheitsprüfung der Mail fehlgeschlagen ist</td><td>Ja, auf Knopfdruck oder zusammen mit der automatischen Domain-Prüfung</td></tr>
 <tr><td>Online-Prüfung von Links</td><td>Domain-Namen der Links und QR-Codes einer Mail an Cloudflare und über rdap.org an das Register, nie die vollständigen Adressen</td><td>Ja, nur auf Knopfdruck oder wenn du es einschaltest</td></tr>
 <tr><td>Externe Bilder</td><td>Abruf beim Server des Absenders</td><td>Ja, erst nach Zustimmung, einmalig oder dauerhaft für einen Absender</td></tr>
 <tr><td>Bild für dein Konto</td><td>Google-Konten mit Google-Anmeldung: Abruf deines Profilbilds bei Google. Andere Anbieter: Aufruf der Webseite deiner Mail-Domain oder deines Mail-Anbieters</td><td>Nein, beim Einrichten des Kontos</td></tr>
@@ -46,7 +47,7 @@
 <tr><td>Links öffnen</td><td>Aufruf der Webseite</td><td>Ja</td></tr>
 <tr><td>Weiterleitungen eines Links prüfen</td><td>Aufruf des Links und aller Seiten, zu denen er weiterleitet</td><td>Ja, nur auf Knopfdruck</td></tr>
 <tr><td>Newsletter abbestellen</td><td>Anfrage an den Absender oder eine Mail von deiner Adresse</td><td>Ja</td></tr></table></div>
-<p class="note">Der jeweilige Server sieht dabei technisch bedingt deine IP-Adresse. Mailadressen und Mail-Inhalte werden für die Domain-Prüfung nicht übertragen.</p>
+<p class="note">Der jeweilige Server sieht dabei technisch bedingt deine IP-Adresse. Mailadressen und Mail-Inhalte werden für diese Online-Prüfungen nicht übertragen.</p>
 </div>
 <div class="card"><h2>Prüfung auf dem Gerät</h2>
 <p>Die Suche nach Phishing-Merkmalen in Text, Links und Anhängen läuft <strong>vollständig auf deinem Gerät</strong>. Es wird kein externer KI-Dienst verwendet.</p>
@@ -96,6 +97,7 @@
 <div class="card"><h2>Other connections</h2>
 <div class="table"><table><tr><th>When</th><th>What is sent</th><th>Optional?</th></tr>
 <tr><td>Online domain check</td><td>The sender's domain name to <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> and, through <a href="https://about.rdap.org">rdap.org</a>, to the registry. For .de domains only when you tap the button, to <a href="https://www.denic.de/datenschutzerklaerung/">DENIC</a></td><td>Yes, can be turned off</td></tr>
+<tr><td>Online check of the sending server</td><td>The IP address of the server that delivered a mail, and the name found for it, to Cloudflare. Only if the authenticity check of the mail failed</td><td>Yes, when you tap the button or together with the automatic domain check</td></tr>
 <tr><td>Online check of links</td><td>The domain names of the links and QR codes in a mail to Cloudflare and, through rdap.org, to the registry, never the full addresses</td><td>Yes, only when you tap the button or turn it on</td></tr>
 <tr><td>External images</td><td>A request to the sender's server</td><td>Yes, only after you agree, once or permanently for a sender</td></tr>
 <tr><td>Picture for your account</td><td>Google accounts with Google sign-in: a request for your profile photo to Google. Other providers: a visit to the website of your mail domain or mail provider</td><td>No, when you set up the account</td></tr>
@@ -103,7 +105,7 @@
 <tr><td>Opening links</td><td>A visit to the website</td><td>Yes</td></tr>
 <tr><td>Checking where a link forwards to</td><td>A visit to the link and all pages it forwards to</td><td>Yes, only when you tap the button</td></tr>
 <tr><td>Unsubscribing</td><td>A request to the sender or a mail from your address</td><td>Yes</td></tr></table></div>
-<p class="note">For technical reasons the server in question sees your IP address. No mail addresses or mail content are sent for domain checks.</p>
+<p class="note">For technical reasons the server in question sees your IP address. No mail addresses or mail content are sent for these online checks.</p>
 </div>
 <div class="card"><h2>On-device checks</h2>
 <p>The search for signs of phishing in text, links and attachments runs <strong>entirely on your device</strong>. No external AI service is used.</p>
